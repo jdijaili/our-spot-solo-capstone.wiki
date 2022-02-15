@@ -21,7 +21,8 @@
 
 ## 5. Upload Photos
 * All users can view photos of the park in the park's description page.
-* Logged in users can upload a photo to the park's description page.
+* Logged in users can upload a photo to the park's description page and provide a ccaption for the photo.
+* Logged in users can edit the caption for the photo or the image they uploaded.
 * Logged in users can delete photos they have previously uploaded. 
 
 ## 6. User Profile 
