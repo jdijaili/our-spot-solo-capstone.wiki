@@ -35,6 +35,7 @@
 | id | integer | not null, primary key |
 | parkId | integer | not null |
 | listId | integer | not null |
+| notes | text | |
 * `parkId` references `parks` table
 * `listId` references `list` table
 
