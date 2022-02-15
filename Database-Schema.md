@@ -47,6 +47,8 @@
 | userId | integer | not null |
 | reply | integer | |
 | commentText | text | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 * `parkId` references `parks` table
 * `userId` references `users` table
 
