@@ -30,7 +30,7 @@
 
 ## Saved Parks
 * As an authenticated user, I want to save parks on lists that I've created so that I can curate parks based on location, favorite parks, etc. 
-* As an authenticated or unathenticated user, I can view the lists I've created so that I can review all my saved parks for future outings.
+* As an authenticated user, I can view the lists I've created so that I can review all my saved parks for future outings.
 * As the creator of a list, I can edit parks on my list or the list details itself so that update or change the information. 
 * As the cretor of the list, I can delete the parks on a list or delete the list entirely so that I can remove parks I no longer want to save. 
 
