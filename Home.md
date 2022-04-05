@@ -1,4 +1,4 @@
-Welcome to the our-spot wiki! 
+Welcome to the Our Spot! 
 
 Our Spot is a park-finding app where users can explore parks in the San Francisco Bay Area, comment on parks, and create lists to save parks based on interest.
 
